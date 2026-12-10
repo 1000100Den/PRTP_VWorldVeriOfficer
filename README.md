@@ -1,0 +1,2 @@
+# PRTP_VWorldVeriOfficer
+SPCHabitatsGen4VRC_Unity向けのワールド設定フォーマットのバリデーター
